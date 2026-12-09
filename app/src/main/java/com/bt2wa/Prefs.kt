@@ -23,6 +23,7 @@ object Prefs {
     fun bluetoothDirs(): List<File> {
         val root = Environment.getExternalStorageDirectory()
         return listOf(
+            File(root, "Download"),
             File(root, "Download/Bluetooth"),
             File(root, "Bluetooth"),
             File(root, "Downloads/Bluetooth"),
